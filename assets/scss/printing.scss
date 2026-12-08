@@ -101,7 +101,8 @@
 					}
 				}
 			}
-			.govuk-footer__gov-crest {
+			.govuk-footer__gov-crest,
+			.govuk-footer__ogl-licence-logo {
 				background: none;
 				mask: none;
 				-webkit-mask: none;
@@ -111,11 +112,6 @@
 					display: block;
 					opacity: 0.5;
 				}
-			}
-			
-			svg.govuk-footer__licence-logo {
-				height: 21px;
-				margin-top: 7px;
 			}
 		}
 	}

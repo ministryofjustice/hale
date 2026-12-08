@@ -26,7 +26,28 @@
     &--print {
       display: none;
     }
-}
+  }
+  &__ogl-licence-logo {
+    display: inline-block;
+    width: 42px;
+    height: 17px;
+
+    background-color: currentColor;
+    mask-image: var(--footer-ogl-licence-url);
+    mask-repeat: no-repeat;
+    mask-position: center;
+    mask-size: contain;
+
+    /* Safari */
+    -webkit-mask-image: var(--footer-ogl-licence-url);
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    -webkit-mask-size: contain;
+
+    &--print {
+      display: none;
+    }
+  }
 
 
 
