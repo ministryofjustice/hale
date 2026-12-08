@@ -49,6 +49,14 @@
     }
   }
 
+  @media screen and (forced-colors: active) {
+    &__gov-crest,
+    &__ogl-licence-logo {
+      forced-color-adjust: none;
+      background-color: CanvasText;
+    }
+  }
+
 
 
 
