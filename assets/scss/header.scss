@@ -94,6 +94,11 @@
       width:47px;
 
       background-color: currentColor;
+
+      @media screen and (forced-colors: active) {
+        forced-color-adjust: none;
+        background-color: CanvasText;
+      }
       mask-image: var(--footer-crest-url);
       mask-repeat: no-repeat;
       mask-position: center;
