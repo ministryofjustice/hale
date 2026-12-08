@@ -29,11 +29,8 @@
 			";
 		}
 	} else {
-		$big_copyright = '<svg xmlns="http://www.w3.org/2000/svg" class="hale-print-arms__crest" id="footer-crest" viewBox="0 0 702.47 624.08">';
-		ob_start();
-		get_template_part( 'partials/govuk-crest-svg-content' );
-		$big_copyright .= ob_get_clean();
-		$big_copyright .=  "</svg><p class='govuk-body hale-print-arms__copyright'>".esc_html__('&copy; Crown copyright', 'hale')."</p>";
+		$big_copyright = "<img class='hale-print-arms__crest' src='".esc_url(hale_mix_asset('/images/govuk-crest.svg'))."'/>";
+		$big_copyright .= "<p class='govuk-body hale-print-arms__copyright'>".esc_html__('&copy; Crown copyright', 'hale')."</p>";
 	}
 
 ?>

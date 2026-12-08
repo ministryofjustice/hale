@@ -63,6 +63,10 @@
 			background-color:#FFF;
 			border-bottom: 1px solid #000;
 
+			.moj-header__logotype-crest {
+				filter: invert(1);
+			}
+
 			.govuk-header__container {
 				border-bottom-width: 0;
 				margin-bottom: 15px;
@@ -97,10 +101,18 @@
 					}
 				}
 			}
-			svg.govuk-footer__gov-crest {
-				fill: #0008;
-				height: 51px;
+			.govuk-footer__gov-crest {
+				background: none;
+				mask: none;
+				-webkit-mask: none;
+				display: none;
+
+				&--print {
+					display: block;
+					opacity: 0.5;
+				}
 			}
+			
 			svg.govuk-footer__licence-logo {
 				height: 21px;
 				margin-top: 7px;
@@ -148,9 +160,9 @@
 
 		&__crest {
 			display: block;
-			margin: auto;
+			margin: 0 auto 1rem;
 			width: 30%;
-			fill: #0008;
+			opacity: 0.5;
 		}
 
 		&__copyright {

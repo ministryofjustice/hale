@@ -1478,9 +1478,9 @@
 
 .govuk-footer {
 	&__gov-crest {
-		fill: var(--footer-crest);
+		color: var(--footer-crest);
 		&:is(:focus *) {
-			fill: var(--footer-crest-focus);
+			color: var(--footer-crest-focus);
 		}
 	}
 }
