@@ -92,6 +92,22 @@
       vertical-align: top;
       height:40px;
       width:47px;
+
+      background-color: currentColor;
+      mask-image: var(--footer-crest-url);
+      mask-repeat: no-repeat;
+      mask-position: center;
+      mask-size: contain;
+
+      /* Safari */
+      -webkit-mask-image: var(--footer-crest-url);
+      -webkit-mask-repeat: no-repeat;
+      -webkit-mask-position: center;
+      -webkit-mask-size: contain;
+
+      &--print {
+        display: none;
+      }
     }
   }
 

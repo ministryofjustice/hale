@@ -70,7 +70,8 @@ $logo_line_2 = 'no' === $org_name_checkbox ? get_bloginfo( 'description' ) : get
         } else {
       ?>
         ">
-        <img role="presentation" class="moj-header__logotype-crest" src="<?php echo esc_url(hale_mix_asset('/images/gov-crest-white.png')); ?>" />
+        <div role="presentation" class="moj-header__logotype-crest" style="--footer-crest-url:url('<?php echo esc_url(hale_mix_asset('/images/gov-crest-white.png'));?>');"></div>
+        <img class="moj-header__logotype-crest moj-header__logotype-crest--print" src="<?php echo esc_url(hale_mix_asset('/images/govuk-crest.svg'))?>"/>
       <?php } //endif for custon logo = no ?>
     <?php } //endif for site logo = yes ?>
     <?php if ( $show_sitename === 'yes' ) { ?>

@@ -64,7 +64,12 @@
 			border-bottom: 1px solid #000;
 
 			.moj-header__logotype-crest {
-				filter: invert(1);
+				background: none;
+				display: none;
+
+				&--print {
+					display: block;
+				}
 			}
 
 			.govuk-header__container {
@@ -104,8 +109,6 @@
 			.govuk-footer__gov-crest,
 			.govuk-footer__ogl-licence-logo {
 				background: none;
-				mask: none;
-				-webkit-mask: none;
 				display: none;
 
 				&--print {
