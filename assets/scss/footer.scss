@@ -1,10 +1,64 @@
 .govuk-footer {
 
+  &__copyright-logo {
+    display: block;
+    text-align: center;
+  }
+
   &__gov-crest {
     display: block;
     margin: 0 auto;
     width: 115px;
+    height: 102px;
+
+    background-color: currentColor;
+    mask-image: var(--footer-crest-url);
+    mask-repeat: no-repeat;
+    mask-position: center;
+    mask-size: contain;
+
+    /* Safari */
+    -webkit-mask-image: var(--footer-crest-url);
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    -webkit-mask-size: contain;
+
+    &--print {
+      display: none;
+    }
   }
+  &__ogl-licence-logo {
+    display: inline-block;
+    width: 42px;
+    height: 17px;
+
+    background-color: currentColor;
+    mask-image: var(--footer-ogl-licence-url);
+    mask-repeat: no-repeat;
+    mask-position: center;
+    mask-size: contain;
+
+    /* Safari */
+    -webkit-mask-image: var(--footer-ogl-licence-url);
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    -webkit-mask-size: contain;
+
+    &--print {
+      display: none;
+    }
+  }
+
+  @media screen and (forced-colors: active) {
+    &__gov-crest,
+    &__ogl-licence-logo {
+      forced-color-adjust: none;
+      background-color: CanvasText;
+    }
+  }
+
+
+
 
   a:not([class]), a[class=""] {
     //deals with any links that aren't classed - makes them GDS footer links
