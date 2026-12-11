@@ -68,7 +68,7 @@ if (!empty($listing_filters) && is_array($listing_filters)) {
                 break;
 
             default:
-                continue;
+                break;
         }
     }
 

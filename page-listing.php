@@ -107,7 +107,7 @@ while (have_posts()) :
             <div class="govuk-grid-column-two-thirds">
                 <?php
                 get_template_part('template-parts/flexible-cpts/listing-results', false, [
-                    'listing-filters'      => $listing_filters,
+                    'listing-filters'      => $listing_filters ?? null,
                     'listing-search-text'  => $listing_search_text,
                 ]);
                 ?>

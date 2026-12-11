@@ -96,7 +96,7 @@ function hale_excerpt_more( $more ) {
 	}
 	global $post;
 	$link  = '';
-	$title = get_the_title( $post->ID );
+	$title = get_the_title( $post?->ID ?? null );
 
 	return hale_read_more_posts( $title, $link );
 }
