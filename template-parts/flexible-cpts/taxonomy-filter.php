@@ -25,7 +25,7 @@ $restrict_field = 'restrict_by_' . $taxonomy_name;
 // https://github.com/ministryofjustice/hale/blob/6d5ca3c9c6ddbcf27b23857223a54bcdf5778def/inc/flexible-cpts.php
 $restrict_terms = get_field($restrict_field);
 
-// Initialise $dropdown_exclude with it's default.
+// Initialise $dropdown_exclude with its default.
 $dropdown_exclude = "";
 
 
