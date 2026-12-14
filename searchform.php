@@ -36,7 +36,7 @@ if ( ! isset( $GLOBALS['hale_search_form_counter'] ) ) {
  * First thing to do is to know which one to display.
 */
 
-if ($args['header'] == true) {
+if (($args['header'] ?? false) == true) {
 	// Search form in header
 ?>
 
