@@ -8,7 +8,7 @@
 		$orange = '#F47738';
 		$red = '#D4351C';
 		$darkRed = '#942514';
-		$blue = '#1D70B8';
+		$blue = '#1B68AC'; // GDS is #1D70B8, changed to better contrast against light grey
 		$fadedBlue = '#D5E8F3'; // Not in the GDS palette, but this is the government style from https://docs.publishing.service.gov.uk/manual/global-banner.html
 		$lightBlue = '#5694CA';
 		$darkBlue = '#003078';
